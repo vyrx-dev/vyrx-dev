@@ -33,6 +33,7 @@ Building **backend systems**, **terminal applications**, and **mobile apps**.
   <img src="https://img.shields.io/badge/Vercel-0d1117?style=for-the-badge&logo=vercel&logoColor=FFFFFF" />
   <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" />
   <img src="https://img.shields.io/badge/Neovim-0d1117?style=for-the-badge&logo=neovim&logoColor=57A143" />
+  <img src="https://img.shields.io/badge/Nix-0d1117?style=for-the-badge&logo=nixos&logoColor=2496ED" />
   <img src="https://img.shields.io/badge/Obsidian-0d1117?style=for-the-badge&logo=obsidian&logoColor=483699" />
 </div>
 
